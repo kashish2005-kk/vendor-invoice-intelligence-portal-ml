@@ -3,8 +3,8 @@ import joblib
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_MODEL_PATH = BASE_DIR / "Invoice Flagging" / "models" / "predict_flag_invoice.pkl"
-DEFAULT_SCALER_PATH = BASE_DIR / "Invoice Flagging" / "models" / "scaler.pkl"
+DEFAULT_MODEL_PATH = BASE_DIR / "Invoice_Flagging" / "models" / "predict_flag_invoice.pkl"
+DEFAULT_SCALER_PATH = BASE_DIR / "Invoice_Flagging" / "models" / "scaler.pkl"
 
 features = [
     "invoice_quantity",

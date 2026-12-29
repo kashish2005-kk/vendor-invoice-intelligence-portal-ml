@@ -3,7 +3,7 @@ import joblib
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_MODEL_PATH = BASE_DIR / "Freight Cost Prediction" / "models" / "predict_freight_model.pkl"
+DEFAULT_MODEL_PATH = BASE_DIR / "Freight_Cost_Prediction" / "models" / "predict_freight_model.pkl"
 
 
 def load_model(model_path: str | Path = DEFAULT_MODEL_PATH):
